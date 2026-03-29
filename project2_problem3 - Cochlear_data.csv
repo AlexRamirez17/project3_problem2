@@ -1,0 +1,13 @@
+subject,treatment,score
+1,trainee,0.05
+1,trainer,0.05
+1,lab,0.04
+2,trainee,0.05
+2,trainer,0.07
+2,lab,0.04
+3,trainee,0.04
+3,trainer,0.06
+3,lab,0.03
+4,trainee,0.15
+4,trainer,0.17
+4,lab,0.1
